@@ -23,13 +23,13 @@ Namen projekta je izdelava **administrativnega vmesnika**, ki omogoča:
 
 Naša rešitev je **namizna aplikacija**, ki omogoča:
 
-- 🧾 **Nalaganje PDF izpiskov**, ki se pretvorijo v JSON objekt  
+-  **Nalaganje PDF izpiskov**, ki se pretvorijo v JSON objekt  
   → omogoča testiranje in ročno preverjanje pravilnosti razčlenjevanja
 
-- 🧪 **Generiranje namišljenih podatkov** (uporabniki, računi, transakcije, lokacije)  
+- **Generiranje namišljenih podatkov** (uporabniki, računi, transakcije, lokacije)  
   → omogoča testiranje funkcionalnosti nad večjo količino podatkov
 
-- 🖥️ **Intuitiven uporabniški vmesnik** za:
+-  **Intuitiven uporabniški vmesnik** za:
   - pregled podatkov
   - napredno filtriranje
   - urejanje in brisanje zapisov
