@@ -1,4 +1,4 @@
-# 📘 Uporaba aplikacije za administratorje
+# Uporaba aplikacije za administratorje
 
 ## 1. Prijava v sistem
 
@@ -56,7 +56,27 @@ Podprto je:
 
 ![podatki](images/GeneriranjeTransacij.png)
 
----
+### 2.4 Testiranje API-jev in razčlenjevalnika
+
+Aplikacija omogoča testiranje ključnih zunanjih API-jev ter internega razčlenjevalnika izpiskov.
+
+#### Google Maps API
+
+- Vnesemo iskalni niz (search string).
+- Rezultat je prikazan kot **JSON objekt** v spodnjem oknu, ki ga lahko ročno urejamo.
+
+#### Razčlenjevalnik izpiskov
+
+- Naložimo datoteko (npr. bančni izpisek).
+- Vnesemo **identifikator uporabnika** in **identifikator(je) lokacij**.
+- Aplikacija vrne **JSON izpisek** skupaj z vsemi transakcijami, ki jih zazna.
+
+#### Exchange Rate API
+
+- Izberemo izvorno valuto (npr. `EUR`).
+- Prikazani so tečaji za vse ciljne valute.
+- Podatki se pridobijo iz **aktualnega API-ja** za devizne tečaje.
+
 
 ## 3. Dostop do API-ja
 

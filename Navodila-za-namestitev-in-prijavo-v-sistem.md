@@ -1,4 +1,4 @@
-# 🛠 Navodila za razvijalce
+# Navodila za razvijalce
 dokument opisuje, kako nastaviš projekt lokalno v okolju IntelliJ IDEA.+
 ##  Namestitev in zagon
 
