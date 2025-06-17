@@ -4,7 +4,7 @@
 
 Aplikacija je namenjena zaposlenim oz. **administratorjem**, ki imajo svoje račune z dodatno **značko**, ki jim omogoča popoln dostop do vseh zahtevkov prek našega API-ja.
 
-![login](images/login.png)
+![login](images/Login.png)
 
 ---
 
@@ -18,7 +18,7 @@ Ko je administrator prijavljen, ima dostop do:
 - **izpiskov transakcij** za posameznega uporabnika
 - **lokacij**, kjer so bile opravljene transakcije
 
-![podatki](images/podatki.png)
+![podatki](images/Podatki.png)
 
 ---
 

@@ -9,14 +9,14 @@ git clone <REPOZITORIJ_URL>
 cd <ime-mape>
 ``` 
 
-### 2. Nastavitev okolja 
-- Ustvari .env datoteko in vanjo kopiraj vsebino .env.example ter izpolni ne izpolnjena polja 
+### 2. Nastavitev okolja
+- Ustvari .env datoteko in vanjo kopiraj vsebino .env.example ter izpolni ne izpolnjena polja
 
 ### 3. Sistemske zahteve
-- nastavi verzijo JDK na 21 
+- nastavi verzijo JDK na 21
 - kotlin verzijo na 1.9.0
 
-### 4. Zagon projekta 
+### 4. Zagon projekta
 - V IntelliJ nastavi MainUIKt kot main class.
 - Zaženi aplikacijo prek gumba
 
