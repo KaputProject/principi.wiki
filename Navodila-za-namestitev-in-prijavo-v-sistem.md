@@ -1,26 +1,23 @@
-## Razvijalci
+# 🛠 Navodila za razvijalce
+dokument opisuje, kako nastaviš projekt lokalno v okolju IntelliJ IDEA.+
+##  Namestitev in zagon
 
-Najprej kloniramo repository in ga odpremo v intelij idea 
-- kopiramo iz .env.example v .env in izpolnimo polja 
-- nato preverimo sistemske zahteve 
--
-
-Nato še spletna aplikacija:
+### 1. Kloniranje repozitorija
 
 ```bash
-cd backend
-# Kopiramo datoteko `.env.example` v `.env` izpolnimo prazna polja
+git clone <REPOZITORIJ_URL>
+cd <ime-mape>
+``` 
 
-npm install
+### 2. Nastavitev okolja 
+- Ustvari .env datoteko in vanjo kopiraj vsebino .env.example ter izpolni ne izpolnjena polja 
 
-npm run dev
-```
+### 3. Sistemske zahteve
+- nastavi verzijo JDK na 21 
+- kotlin verzijo na 1.9.0
 
-```bash
-cd frontend
-# Kopiramo datoteko `.env.example` v `.env` izpolnimo prazna polja
+### 4. Zagon projekta 
+- V IntelliJ nastavi MainUIKt kot main class.
+- Zaženi aplikacijo prek gumba
 
-npm install
-
-npm start
-```
+![Run project](images/runProject.png)
