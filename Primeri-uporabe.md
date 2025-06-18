@@ -89,6 +89,6 @@ Administratorji imajo dostop do vseh API endpointov, ki omogočajo:
 
 - Le administratorji z ustreznim **žetonom** (token) lahko dostopajo do teh funkcionalnosti.
 - Prijava je zaščitena s preverjanjem veljavnosti JWT žetonov.
-
+- Gesla so shranjena šifrirano (npr. bcrypt)
 ---
 
